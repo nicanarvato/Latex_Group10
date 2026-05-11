@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1778470700.19511 "main.bcf" "main.bbl" "main" 1778486232.35617 0
-  "main.bcf" 1778486232 115637 8ae6c6fabb0eed04a4be36b224c2b5b1 "pdflatex"
+["biber main"] 1778470700.19511 "main.bcf" "main.bbl" "main" 1778488352.08174 0
+  "main.bcf" 1778488351 115637 8ae6c6fabb0eed04a4be36b224c2b5b1 "pdflatex"
   "references.bib" 1778470654 23386 2a05c0fac61e7761014a9d6904bf21a8 ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1778486228.34043 "c:/Users/user/Downloads/LATEX/main.tex" "main.pdf" "main" 1778486232.3568 0
+["pdflatex"] 1778488348.23499 "c:/Users/user/Downloads/LATEX/main.tex" "main.pdf" "main" 1778488352.08239 0
   "C:/Users/user/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1778417890 164858 1926c8d7bd1823f0c8393a5c0272d2d9 ""
   "C:/Users/user/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1778418225 13349788 70d18e17d45aa22923e5d22dc3370db3 ""
   "C:/Users/user/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/newtx/ntx-ot1-tlf-pc.enc" 1736607166 2211 c42193888177bc8f86d55dca129a9358 ""
@@ -234,20 +234,20 @@
   "C:/Users/user/AppData/Local/Programs/MiKTeX/tex/latex/xpatch/xpatch.sty" 1585221260 8510 7803f78066c4f9d008405191a4b43073 ""
   "C:/Users/user/AppData/Local/Programs/MiKTeX/tex/latex/xstring/xstring.sty" 1693735632 123 a302f2c651a95033260db60e51527ae8 ""
   "C:/Users/user/AppData/Local/Programs/MiKTeX/tex/latex/xurl/xurl.sty" 1641733940 4675 e4b8c405820368c2dfb03526e16d725a ""
-  "c:/Users/user/Downloads/LATEX/main.tex" 1778486226 66833 9e296e834644fcfd0eb7b37bac36a9f6 ""
+  "c:/Users/user/Downloads/LATEX/main.tex" 1778488333 66826 f32f7c2b8325b87c558016a2b3a7f8fb ""
   "images/Conceptual Paradigm.jpg" 1774531331 77895 ec455d973885862527da6795f11569c3 ""
   "images/E-Health for All System design Architecture.jpg" 1774531430 95775 0cf1bcd3f00e7e3bc11338d7b277f654 ""
   "images/System Workflows.jpg" 1777712186 89543 dc6a87759d8a58c039079b0cfa69c79c ""
   "images/Theoretical Paradigm.jpg" 1777698976 42028 59a1db713635eec4481345f35ae4eb39 ""
   "images/Use Case Diagram.jpg" 1774531355 66435 e453a8517170c9075675895c91d3c2fc ""
-  "main.aux" 1778486232 21722 46347cbc65a25e1aa6de75ae1e44babc "pdflatex"
+  "main.aux" 1778488351 21722 46347cbc65a25e1aa6de75ae1e44babc "pdflatex"
   "main.bbl" 1778470702 109484 7223829c2c246dcdc2a47faef8baf40b "biber main"
-  "main.lof" 1778486232 936 d28d7614dfa539dd44a81a9af6e75dfc "pdflatex"
-  "main.lot" 1778486232 1056 78032e29b0133cf9674f58246fba079b "pdflatex"
-  "main.out" 1778486232 7790 590b4cee3d37de6c4b47f0960cfc4951 "pdflatex"
-  "main.run.xml" 1778486232 2402 05765085d18e81025e591027ecbce8c4 "pdflatex"
-  "main.tex" 1778486226 66833 9e296e834644fcfd0eb7b37bac36a9f6 ""
-  "main.toc" 1778486232 3786 b9f321d5cde4d9da3a24bf821cbf34ad "pdflatex"
+  "main.lof" 1778488351 936 d28d7614dfa539dd44a81a9af6e75dfc "pdflatex"
+  "main.lot" 1778488351 1056 78032e29b0133cf9674f58246fba079b "pdflatex"
+  "main.out" 1778488351 7790 590b4cee3d37de6c4b47f0960cfc4951 "pdflatex"
+  "main.run.xml" 1778488351 2402 05765085d18e81025e591027ecbce8c4 "pdflatex"
+  "main.tex" 1778488333 66826 f32f7c2b8325b87c558016a2b3a7f8fb ""
+  "main.toc" 1778488351 3786 b9f321d5cde4d9da3a24bf821cbf34ad "pdflatex"
   "research.cls" 1778472881 2897 46d4451540a175ee4f6e94a7acbe2af5 ""
   (generated)
   "main.aux"
