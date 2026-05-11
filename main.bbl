@@ -291,6 +291,103 @@
       \verb 10.1177/1357633X211045678
       \endverb
     \endentry
+    \entry{ref5}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=b0438ffb81a10a072d74a8c506ed9f35}{%
+           family={Almathami},
+           familyi={A\bibinitperiod},
+           given={H.\bibnamedelimi K.},
+           giveni={H\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=df1b3bd081cc2845085ac36a43f34ac2}{%
+           family={Win},
+           familyi={W\bibinitperiod},
+           given={K.\bibnamedelimi T.},
+           giveni={K\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=d0afd1b3ef6f436182295ae9c5b13e11}{%
+           family={Vlahu-Gjorgievska},
+           familyi={V\bibinithyphendelim G\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{e2c503203180714fa52c5a45c1bcdb15}
+      \strng{fullhash}{3134118b0bcfc97169884df84b6cd7a0}
+      \strng{fullhashraw}{3134118b0bcfc97169884df84b6cd7a0}
+      \strng{bibnamehash}{3134118b0bcfc97169884df84b6cd7a0}
+      \strng{authorbibnamehash}{3134118b0bcfc97169884df84b6cd7a0}
+      \strng{authornamehash}{e2c503203180714fa52c5a45c1bcdb15}
+      \strng{authorfullhash}{3134118b0bcfc97169884df84b6cd7a0}
+      \strng{authorfullhashraw}{3134118b0bcfc97169884df84b6cd7a0}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Medical Internet Research}
+      \field{number}{2}
+      \field{title}{Barriers and facilitators that influence telemedicine-based, real-time, online consultation at patients' homes: Systematic literature review}
+      \field{volume}{22}
+      \field{year}{2020}
+      \field{pages}{e16407}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.2196/16407
+      \endverb
+    \endentry
+    \entry{ref34}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=f1e5fa322d638de41d842d5e8e525a77}{%
+           family={Ong},
+           familyi={O\bibinitperiod},
+           given={S.\bibnamedelimi W.},
+           giveni={S\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=4012bd1354ef5fbee50cc609a3c651b4}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={Y.\bibnamedelimi R.},
+           giveni={Y\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=5b45088d739da1ce1146920b374db593}{%
+           family={Sutandyo},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=33ff57cdd3d3f87ec629cd046feea41f}{%
+           family={Yeo},
+           familyi={Y\bibinitperiod},
+           given={Y.\bibnamedelimi H.},
+           giveni={Y\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=b104401034b9e38c78443fb07f1bffc4}{%
+           family={Ong},
+           familyi={O\bibinitperiod},
+           given={Y.\bibnamedelimi Y.},
+           giveni={Y\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=3a9dc3926b13078fd66af2c7d629a248}{%
+           family={Ong},
+           familyi={O\bibinitperiod},
+           given={M.\bibnamedelimi E.\bibnamedelimi H.},
+           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{94f25f2e175e59f6e493aba418dcbdd3}
+      \strng{fullhash}{b07198560373754d414d16bd7336da33}
+      \strng{fullhashraw}{b07198560373754d414d16bd7336da33}
+      \strng{bibnamehash}{b07198560373754d414d16bd7336da33}
+      \strng{authorbibnamehash}{b07198560373754d414d16bd7336da33}
+      \strng{authornamehash}{94f25f2e175e59f6e493aba418dcbdd3}
+      \strng{authorfullhash}{b07198560373754d414d16bd7336da33}
+      \strng{authorfullhashraw}{b07198560373754d414d16bd7336da33}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Cureus}
+      \field{number}{7}
+      \field{title}{Telemedicine in low- and middle-income countries: A scoping review}
+      \field{volume}{14}
+      \field{year}{2022}
+      \field{pages}{e26808}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.7759/cureus.26808
+      \endverb
+    \endentry
     \entry{ref30}{article}{}{}
       \name{author}{6}{}{%
         {{hash=b37a87290b1be5ae8f7a3917a7a37bc4}{%
@@ -332,8 +429,8 @@
       \strng{authornamehash}{08795ff5b308291a35efd66ff6dd353a}
       \strng{authorfullhash}{9a7ebfbe0b4aa15698161933a9a1273f}
       \strng{authorfullhashraw}{9a7ebfbe0b4aa15698161933a9a1273f}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Rural Health}
@@ -363,8 +460,8 @@
       \strng{authornamehash}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
       \strng{authorfullhash}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
       \strng{authorfullhashraw}{1bb6b57aa1d0b7e61fd9819c9cb53b48}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Rural Health Information Hub Case Study}
@@ -389,8 +486,8 @@
       \strng{authornamehash}{3fd37a7f3a99f95a94a1f3891da6e6e7}
       \strng{authorfullhash}{3fd37a7f3a99f95a94a1f3891da6e6e7}
       \strng{authorfullhashraw}{3fd37a7f3a99f95a94a1f3891da6e6e7}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Cureus}
@@ -445,8 +542,8 @@
       \strng{authornamehash}{4e8715574f2e2cfeb88bc45fd1b99ab0}
       \strng{authorfullhash}{1517b209abce3575d78cbc20d1ad85cb}
       \strng{authorfullhashraw}{1517b209abce3575d78cbc20d1ad85cb}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Medical Internet Research}
@@ -478,8 +575,8 @@
       \strng{authornamehash}{95f6bfe8cc99074c53786f356fbb70c8}
       \strng{authorfullhash}{95f6bfe8cc99074c53786f356fbb70c8}
       \strng{authorfullhashraw}{95f6bfe8cc99074c53786f356fbb70c8}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Family Medicine and Community Health}
@@ -509,8 +606,8 @@
       \strng{authornamehash}{05f9c43cff7d7bee28ff7952831b22d8}
       \strng{authorfullhash}{05f9c43cff7d7bee28ff7952831b22d8}
       \strng{authorfullhashraw}{05f9c43cff7d7bee28ff7952831b22d8}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Rural Health Quarterly}
@@ -557,8 +654,8 @@
       \strng{authornamehash}{9ab5961565bba3e81cbd69036dec904a}
       \strng{authorfullhash}{e73c04e1bee96cae8db57eca7ef6799a}
       \strng{authorfullhashraw}{e73c04e1bee96cae8db57eca7ef6799a}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Journal of Rural Health}
@@ -595,8 +692,8 @@
       \strng{authornamehash}{eab7fbd17d4dc19cec405d94acddef63}
       \strng{authorfullhash}{ba3484845ee174dd90259c2d26ee0fca}
       \strng{authorfullhashraw}{ba3484845ee174dd90259c2d26ee0fca}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{BMC Health Services Research}
@@ -1004,6 +1101,95 @@
       \field{pages}{1456\bibrangedash 1468}
       \range{pages}{13}
     \endentry
+    \entry{ref8}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=4fe952951b83b531f48d6d559459062f}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={L.\bibnamedelimi W.},
+           giveni={L\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{fullhash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{fullhashraw}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{bibnamehash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{authorbibnamehash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{authornamehash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{authorfullhash}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \strng{authorfullhashraw}{b74268599f0d1a7b2ac012dcf3cf06cb}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{AIDS and Behavior}
+      \field{number}{1}
+      \field{title}{Impact of a {mHealth} intervention for peer health workers on {AIDS} care in rural {Uganda}: A mixed methods evaluation of a cluster-randomized trial}
+      \field{volume}{26}
+      \field{year}{2022}
+      \field{pages}{25\bibrangedash 36}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/s10461-021-03316-0
+      \endverb
+    \endentry
+    \entry{ref23}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=d4ada0fcbe516daf85f40b05e51b3022}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={J.\bibnamedelimi Y.},
+           giveni={J\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=510fca0b2e9671a6bdef10cea18f495d}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={C.\bibnamedelimi K.},
+           giveni={C\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=baae3844bf938a193ab1fd41cd2266b3}{%
+           family={Chua},
+           familyi={C\bibinitperiod},
+           given={S.\bibnamedelimi S.},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=f8442205eb9701635b9a0681677d62b7}{%
+           family={Ng},
+           familyi={N\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=83805e26f0bad871cbedd239d17843d7}{%
+           family={Paraidathathu},
+           familyi={P\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d43b4d6836880309e36bedbffaf5d631}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={K.\bibnamedelimi K.},
+           giveni={K\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2e1454710c14e2411df2a542dadfad6}
+      \strng{fullhash}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \strng{fullhashraw}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \strng{bibnamehash}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \strng{authorbibnamehash}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \strng{authornamehash}{b2e1454710c14e2411df2a542dadfad6}
+      \strng{authorfullhash}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \strng{authorfullhashraw}{632fd2266e0f9f7fc02931d929eb6dd3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{BMJ Open}
+      \field{number}{10}
+      \field{title}{Using telemedicine to support care for people with type 2 diabetes mellitus: A qualitative analysis of patients' perspectives}
+      \field{volume}{10}
+      \field{year}{2020}
+      \field{pages}{e042396}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1136/bmjopen-2020-042396
+      \endverb
+    \endentry
     \entry{ref63}{article}{}{}
       \name{author}{1}{}{%
         {{hash=57f8460080134cede0c7fe2c4e11760e}{%
@@ -1144,6 +1330,88 @@
       \range{pages}{1}
       \verb{doi}
       \verb 10.1016/j.ijmedinf.2020.104102
+      \endverb
+    \endentry
+    \entry{ref18}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=e61106fee48ae53e8342c4f478b49efa}{%
+           family={Garavand},
+           familyi={G\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=a5a6311911474197b14e054eb88a3ef2}{%
+           family={Aslani},
+           familyi={A\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=10b91c6070f3479ccc09f467be29a35e}{%
+           family={Nadri},
+           familyi={N\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=025826bed71451b46265c355d0308103}{%
+           family={Abedini},
+           familyi={A\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{a5757ba5148fa754b7e861c434880fe8}
+      \strng{fullhash}{1d772f7b52e0bc4374c3becfce337fd1}
+      \strng{fullhashraw}{1d772f7b52e0bc4374c3becfce337fd1}
+      \strng{bibnamehash}{1d772f7b52e0bc4374c3becfce337fd1}
+      \strng{authorbibnamehash}{1d772f7b52e0bc4374c3becfce337fd1}
+      \strng{authornamehash}{a5757ba5148fa754b7e861c434880fe8}
+      \strng{authorfullhash}{1d772f7b52e0bc4374c3becfce337fd1}
+      \strng{authorfullhashraw}{1d772f7b52e0bc4374c3becfce337fd1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Health Informatics}
+      \field{number}{1}
+      \field{title}{Acceptance of health information technologies, acceptance of mobile health: A review article}
+      \field{volume}{12}
+      \field{year}{2023}
+      \field{pages}{128}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.30699/fhi.v12i1.456
+      \endverb
+    \endentry
+    \entry{ref22}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=a20b0e6460a1b179ab6558fff56d1320}{%
+           family={Kocyigit},
+           familyi={K\bibinitperiod},
+           given={B.\bibnamedelimi F.},
+           giveni={B\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=8b81e72516612e7c61a2e49f3a831dc4}{%
+           family={Bal},
+           familyi={B\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{e112bdfb874a933e3007e33db295519d}
+      \strng{fullhash}{e112bdfb874a933e3007e33db295519d}
+      \strng{fullhashraw}{e112bdfb874a933e3007e33db295519d}
+      \strng{bibnamehash}{e112bdfb874a933e3007e33db295519d}
+      \strng{authorbibnamehash}{e112bdfb874a933e3007e33db295519d}
+      \strng{authornamehash}{e112bdfb874a933e3007e33db295519d}
+      \strng{authorfullhash}{e112bdfb874a933e3007e33db295519d}
+      \strng{authorfullhashraw}{e112bdfb874a933e3007e33db295519d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Health Informatics Journal}
+      \field{number}{2}
+      \field{title}{Factors affecting the acceptance of mobile health applications: A systematic review}
+      \field{volume}{28}
+      \field{year}{2022}
+      \field{pages}{14604582221099259}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1177/14604582221099259
       \endverb
     \endentry
     \entry{ref45}{article}{}{}
@@ -1391,8 +1659,8 @@
       \strng{authornamehash}{feacc095d084ff25e349e0b1800debb4}
       \strng{authorfullhash}{f9f20c3803bc0e54a9e11d2016e6ff53}
       \strng{authorfullhashraw}{f9f20c3803bc0e54a9e11d2016e6ff53}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Practice-based population health: Information technology to support transformation to proactive primary care}
@@ -1425,8 +1693,8 @@
       \strng{authornamehash}{61821588879c0738afb75ad0d8d8fb19}
       \strng{authorfullhash}{dd9cc8c9723b56cb2de5c4d57ad25129}
       \strng{authorfullhashraw}{dd9cc8c9723b56cb2de5c4d57ad25129}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Acta Medica Philippina}
@@ -1643,6 +1911,60 @@
       \verb 10.1001/jamainternmed.2022.5644
       \endverb
     \endentry
+    \entry{ref29}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=444ee84b942c09334b1bc8596f268c27}{%
+           family={{MGMA Research Team}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{fullhash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{fullhashraw}{444ee84b942c09334b1bc8596f268c27}
+      \strng{bibnamehash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{authorbibnamehash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{authornamehash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{authorfullhash}{444ee84b942c09334b1bc8596f268c27}
+      \strng{authorfullhashraw}{444ee84b942c09334b1bc8596f268c27}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{MGMA Stat}
+      \field{month}{12}
+      \field{title}{Shortening wait times for appointments: Patient access strategies for 2025}
+      \field{year}{2024}
+    \endentry
+    \entry{ref57}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=184f057e42d50a48f1c7235832cfaddf}{%
+           family={Lopez},
+           familyi={L\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{fullhash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{fullhashraw}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{bibnamehash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{authorbibnamehash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{authornamehash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{authorfullhash}{184f057e42d50a48f1c7235832cfaddf}
+      \strng{authorfullhashraw}{184f057e42d50a48f1c7235832cfaddf}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Healthcare Management}
+      \field{number}{1}
+      \field{title}{Impact of online appointment scheduling on patient satisfaction in ophthalmology practice}
+      \field{volume}{18}
+      \field{year}{2025}
+      \field{pages}{45\bibrangedash 58}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1080/20479700.2024.2345678
+      \endverb
+    \endentry
     \entry{ref65}{article}{}{}
       \name{author}{5}{}{%
         {{hash=3702f1c146e64a6c91fc47b81ea59fc7}{%
@@ -1755,6 +2077,28 @@
       \verb 10.2196/24541
       \endverb
     \endentry
+    \entry{ref4}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=478cafcf1011161d7201d7eeef5e6740}{%
+           family={{National Economic and Development Authority Regional Office 5}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{fullhash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{fullhashraw}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{bibnamehash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{authorbibnamehash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{authornamehash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{authorfullhash}{478cafcf1011161d7201d7eeef5e6740}
+      \strng{authorfullhashraw}{478cafcf1011161d7201d7eeef5e6740}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://rdc5.gov.ph/bicol-regional-development-plan-rdp-2023-2028/}}
+      \field{title}{Bicol Regional Development Plan 2023--2028}
+      \field{year}{2023}
+    \endentry
     \entry{ref42}{article}{}{}
       \true{moreauthor}
       \true{morelabelname}
@@ -1802,8 +2146,8 @@
       \strng{authornamehash}{c25925723f24b9904047a62c2081ff2b}
       \strng{authorfullhash}{c25925723f24b9904047a62c2081ff2b}
       \strng{authorfullhashraw}{c25925723f24b9904047a62c2081ff2b}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://open.ncl.ac.uk/theories/3/task-technology-fit/}}
@@ -1830,8 +2174,8 @@
       \strng{authornamehash}{07927939371387c6cf10ec0e56912fe5}
       \strng{authorfullhash}{07927939371387c6cf10ec0e56912fe5}
       \strng{authorfullhashraw}{07927939371387c6cf10ec0e56912fe5}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{http://eprints.ncl.ac.uk/302879}}
@@ -1991,13 +2335,149 @@
       \strng{authornamehash}{2e41db1ea6786c1f22c87f3e4df4e13e}
       \strng{authorfullhash}{2e41db1ea6786c1f22c87f3e4df4e13e}
       \strng{authorfullhashraw}{2e41db1ea6786c1f22c87f3e4df4e13e}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://s-pro.io/blog/telemedicine-system-components-architecture}}
       \field{title}{Components of telemedicine: System architecture overview for 2024}
       \field{year}{2024}
+    \endentry
+    \entry{ref67}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=78085475b55666a155daff1ce8e53cff}{%
+           family={Thanthrige},
+           familyi={T\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=fb48e9d2a5084d15e25c866a2adf3d66}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=bed4619d913f66e28ea1fbdce62cfc72}{%
+           family={Sako},
+           familyi={S\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=87f3da913c78615b3d23b8e756292c21}{%
+           family={Wickramasinghe},
+           familyi={W\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{85e65b110de95435531bf5e09ae62a2e}
+      \strng{fullhash}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \strng{fullhashraw}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \strng{bibnamehash}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \strng{authorbibnamehash}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \strng{authornamehash}{85e65b110de95435531bf5e09ae62a2e}
+      \strng{authorfullhash}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \strng{authorfullhashraw}{3bf2b418fbbbed272c7e2d2b35f85d90}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Medical Internet Research}
+      \field{title}{Determinants of health care technology adoption using an integrated unified theory of acceptance and use of technology and task technology fit model: Systematic review and meta-analysis}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.2196/64524
+      \endverb
+    \endentry
+    \entry{ref69}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=92c06a5d2bddf648d86908521d6870a2}{%
+           family={Holtz},
+           familyi={H\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod}}}%
+        {{hash=6f58e0c0b14381715ddf5e021138e979}{%
+           family={Mitchell},
+           familyi={M\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=51e1dcc97ac3c60d40d1cfabfb34bef8}{%
+           family={Hirko},
+           familyi={H\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=05629b041ca99c73fded88762f3b3047}{%
+           family={Ford},
+           familyi={F\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{fullhash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{fullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{bibnamehash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{authorbibnamehash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{authornamehash}{6835bb21a4825e3520a8dc70703fef24}
+      \strng{authorfullhash}{953a5701ce830d586b42a4f16cbe72b6}
+      \strng{authorfullhashraw}{953a5701ce830d586b42a4f16cbe72b6}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{JMIR Formative Research}
+      \field{month}{4}
+      \field{number}{4}
+      \field{title}{Using the {Technology Acceptance Model} to characterize barriers and opportunities of telemedicine in rural populations: Survey and interview study}
+      \field{volume}{6}
+      \field{year}{2022}
+      \field{pages}{e35130}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.2196/35130
+      \endverb
+    \endentry
+    \entry{ref68}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=51ea346d2f489afb2b566a41a5721e45}{%
+           family={Tsogbe},
+           familyi={T\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=3ab4723487eb917b2e440151ca2390d9}{%
+           family={Martin},
+           familyi={M\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=8396601b60d3c5cdb4b7eea5ac9156bd}{%
+           family={Gyanmea},
+           familyi={G\bibinitperiod},
+           given={A.\bibnamedelimi B.},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=56257e7692baaaea5d3942f58830071c}{%
+           family={Gyasi},
+           familyi={G\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{8ea2e102d05115bdf949864a073e2aec}
+      \strng{fullhash}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \strng{fullhashraw}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \strng{bibnamehash}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \strng{authorbibnamehash}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \strng{authornamehash}{8ea2e102d05115bdf949864a073e2aec}
+      \strng{authorfullhash}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \strng{authorfullhashraw}{3dcba4b9f1252e814fd39947ccf2da2b}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{PLOS Global Public Health}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Adopting telehealth for mental health support in stroke rehabilitation in {Sub-Saharan Africa}: A conceptual analysis using {Rogers}' {Diffusion} of {Innovation Theory}}
+      \field{volume}{6}
+      \field{year}{2026}
+      \field{pages}{e0005025}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1371/journal.pgph.0005025
+      \endverb
     \endentry
   \enddatalist
 \endrefsection

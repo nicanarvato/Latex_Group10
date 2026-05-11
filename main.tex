@@ -1,170 +1,196 @@
 % main.tex
 % E-Health for All: A User-Centered Telemedicine System
-% IEEE Research Format with full Chapter 1 and Chapter 2 content
+% IEEE Research Format - Full Capstone Paper
 
-\documentclass[12pt]{report}
+\documentclass[12pt]{research}
 
 % -----------------------------------------------
-% Packages
+% Custom chapter and section formatting
 % -----------------------------------------------
-\usepackage{geometry}
-\geometry{top=1in, bottom=1in, left=1.5in, right=1in}
 
-\usepackage{graphicx}
-\graphicspath{{images/}}
+% Chapter: centered, bold, 14pt, "CHAPTER X:" + uppercase title
+\titleformat{\chapter}[block]
+  {\normalfont\fontsize{14}{16}\bfseries\centering}
+  {CHAPTER \thechapter:}{0.5em}{\MakeUppercase}
+\titlespacing*{\chapter}{0pt}{0pt}{24pt}
 
-\usepackage{booktabs}       % Professional table rules
-\usepackage{array}          % Extended column options
-\usepackage{amsmath}        % Math equations and formulas
-\usepackage{amssymb}        % Math symbols
-\usepackage{hyperref}       % Clickable citations and links
-\usepackage{url}            % URL formatting
-\usepackage{longtable}      % Tables spanning multiple pages
-\usepackage{caption}        % Custom caption formatting
-\usepackage{setspace}       % Line spacing control
-\usepackage{enumitem}       % List formatting control
-\usepackage{float}
-\usepackage{indentfirst}
-\usepackage{fancyhdr}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot[R]{\thepage}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
+% Section: bold, 12pt, left-aligned
+\titleformat{\section}
+  {\normalfont\fontsize{12}{14}\bfseries}
+  {\thesection}{1em}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
 
-\usepackage{titlesec}
-\titleformat{\chapter}[hang]
-  {\normalfont\huge\bfseries}{\thechapter}{1em}{}
-\titlespacing*{\chapter}{0pt}{-0pt}{0pt}
-\usepackage[backend=biber, style=ieee]{biblatex}
-\addbibresource{references.bib}
+% Subsection: bold italic, 12pt
+\titleformat{\subsection}
+  {\normalfont\fontsize{12}{14}\bfseries}
+  {\thesubsection}{1em}{}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
 
 % -----------------------------------------------
 % Document Metadata
 % -----------------------------------------------
 \title{E-Health for All: A User-Centered Telemedicine System}
-\author{ Narvato, Dominnica SL.}
-\setlength{\headheight}{14pt}
-\addtolength{\topmargin}{-2.49998pt}
+\author{Alinday, Bruzo, Narvato, Paraiso, Villamer}
 
 % -----------------------------------------------
+% Begin Document
 % -----------------------------------------------
 \begin{document}
-% -----------------------------------------------
-\fancypagestyle{plain}{%
-  \fancyhf{}
-  \fancyfoot[R]{\thepage}
-  \renewcommand{\headrulewidth}{0pt}
-}
+
+% Roman page numbering for front matter (i, ii, iii...)
+\pagenumbering{roman}
 
 %===============================================
 % TITLE PAGE
 %===============================================
 \thispagestyle{empty}
-\vspace*{-2.5cm}\begin{center}
-  \vspace*{1in}
-  {\Huge\bfseries E-Health for All: A User-Centered Telemedicine System \par}
-  \vspace{1.5in}
-  An Undergraduate Research Paper\\
-  Presented to the Faculty of the\\
-  College of Computer Studies\\
-  Naga College Foundation, Inc.\\
-  Naga City\\
-  \vspace{1in}
-  In Partial Fulfillment of\\
-  the Requirements for the Degree\\
-  Bachelor of Science in Information Systems\\
-  \vspace{1in}
-  Alinday, Mark Joseph M.\\
-  Bruzo, Ian\\
-  Narvato, Dominnica SL.\\
-  Paraiso, Kristine Carla I.\\
-  Villamer, EJ Andrei J.\\
-  \vspace{1.5in}
+\begin{center}
+  \vspace*{-0.5in}
+  {\fontsize{18}{22}\bfseries E-Health for All:\\[8pt]
+   A User-Centered Telemedicine System\par}
+
+  \vspace{0.7in}
+  An Undergraduate Research Paper\\[4pt]
+  Presented to the Faculty of the\\[4pt]
+  College of Computer Studies\\[4pt]
+  Naga College Foundation, Inc.\\[4pt]
+  Naga City
+
+  \vspace{0.6in}
+  In Partial Fulfillment of\\[4pt]
+  the Requirements for the Degree\\[4pt]
+  Bachelor of Science in Information Systems
+
+  \vspace{0.6in}
+  Alinday, Mark Joseph M.\\[2pt]
+  Bruzo, Ian\\[2pt]
+  Narvato, Dominnica SL.\\[2pt]
+  Paraiso, Kristine Carla I.\\[2pt]
+  Villamer, EJ Andrei J.
+
+  \vfill
   2027
 \end{center}
 \clearpage
 
 %===============================================
-% APPROVAL SHEET
+%
 %===============================================
-\chapter*{\vspace*{-1.0cm}\begin{center}Approval Sheet\end{center}}
+\chapter*{}
+\addcontentsline{toc}{chapter}{Certification and Approval Sheet}
+\thispagestyle{plain}
+\vspace*{-0.5in}   % ← ADD THIS LINE to pull everything up
+
 \begin{center}
-  {\bfseries NAGA COLLEGE FOUNDATION, INC.}\\[0.4em]
-  {\bfseries COLLEGE OF COMPUTER STUDIES}\\[0.4em]
-  {\bfseries NAGA CITY}\\[1.5em]
+  \textbf{NAGA COLLEGE FOUNDATION, INC.}\\
+  College of Computer Studies\\
+  City of Naga\\[0.1in]
+  \textbf{APPROVAL SHEET}
 \end{center}
 
-\noindent
-This is to certify that the undergraduate research paper prepared by
-\textbf{Alinday, Mark Joseph M., Bruzo, Ian, Narvato, Dominnica SL.,
-Paraiso, Kristine Carla I., and Villamer, EJ Andrei J.}, entitled
-\textbf{``E-Health for All: A User-Centered Telemedicine System''} submitted
-in fulfillment of the requirements for the degree of Bachelor of Science in
-Information Systems complies with the regulations of the institution and meets
-the accepted standards with respect to originality.
+\vspace{0.05in}
 
-\vspace{1.5em}
-\noindent\textbf{Signed by the examination committee}
-\vspace{1.5em}
+This thesis project of \textbf{ALINDAY, MARK JOSEPH M.},
+\textbf{BRUZO, IAN}, \textbf{NARVATO, DOMINNICA SL.},
+\textbf{PARAISO, KRISTINE CARLA I.}, and \textbf{VILLAMER, EJ ANDREI J.}
+entitled \textbf{``E-HEALTH FOR ALL: A USER-CENTERED TELEMEDICINE
+SYSTEM''} was prepared and submitted in partial fulfillment of the
+requirements for the degree of Bachelor of Science in Information
+Systems. It has been examined and is recommended for acceptance and
+approval for oral examination.
 
-\begin{tabular}{p{4.5cm} p{3.5cm} p{3cm}}
-  \toprule
-  \textbf{Name} & \textbf{Signature} & \textbf{Date} \\
-  \midrule
-  \rule{4cm}{0.4pt} & \rule{3cm}{0.4pt} & \rule{2.5cm}{0.4pt} \\
-  (Chairman) & & \\[1.5em]
-  \rule{4cm}{0.4pt} & \rule{3cm}{0.4pt} & \rule{2.5cm}{0.4pt} \\
-  (Panelist) & & \\[1.5em]
-  \rule{4cm}{0.4pt} & \rule{3cm}{0.4pt} & \rule{2.5cm}{0.4pt} \\
-  (Panelist) & & \\[1.5em]
-  \rule{4cm}{0.4pt} & \rule{3cm}{0.4pt} & \rule{2.5cm}{0.4pt} \\
-  (Adviser) & & \\[1.5em]
-  \rule{4cm}{0.4pt} & \rule{3cm}{0.4pt} & \rule{2.5cm}{0.4pt} \\
-  (Moderator) & & \\
-  \bottomrule
-\end{tabular}
-\vfill
+\vspace{0.12in}
+\begin{center}
+  \textbf{[ADVISER NAME]}\\
+  Adviser
+\end{center}
+
+\vspace{0.1in}
+\begin{center}
+  \textbf{THESIS COMMITTEE}\\[0.05in]
+  \textbf{[CHAIRMAN NAME]}\\
+  Chairman
+\end{center}
+
+\noindent\begin{minipage}{0.48\textwidth}
+  \centering
+  \textbf{[PANELIST 1 NAME]}\\
+  Panel Member
+\end{minipage}%
+\begin{minipage}{0.48\textwidth}
+  \centering
+  \textbf{[PANELIST 2 NAME]}\\
+  Panel Member
+\end{minipage}
+
+\vspace{0.1in}
+\begin{center}
+  \textbf{[SECRETARY NAME]}\\
+  Secretary
+\end{center}
+
+\vspace{0.1in}
+\begin{center}
+  \textbf{PANEL OF EXAMINERS}\\
+  Approved by the Committee on Oral Examinations on [DATE].\\[0.05in]
+  \textbf{[CHAIRMAN NAME]}\\
+  Chairman
+\end{center}
+
+\vspace{0.08in}
+\noindent\begin{minipage}{0.5\textwidth}
+  \centering
+  \textbf{[PANELIST 1 NAME]}\\
+  Panel Member
+\end{minipage}%
+\begin{minipage}{0.5\textwidth}
+  \centering
+  \textbf{[PANELIST 2 NAME]}\\
+  Panel Member
+\end{minipage}
+
+\vspace{0.25in}
+
+\noindent Accepted and approved in partial fulfillment of the
+requirements for the degree of Bachelor of Science in Information
+Systems.
+
+\vspace{0.12in}
+\begin{center}
+  \textbf{ANNA LORETTA C. ROMULO, PhD}\\
+  Dean
+\end{center}
+
 \clearpage
 
 %===============================================
-% CERTIFICATIONS & FRONT MATTER
+% TABLE OF CONTENTS, FIGURES, TABLES
 %===============================================
-\chapter*{\vspace*{-1.0cm}\begin{center}Secretary's Certification\end{center}}
-\clearpage
-
-\chapter*{\vspace*{-1.0cm}\begin{center}Editor's Certification\end{center}}
-\clearpage
-
-\chapter*{\vspace*{-1.0cm}\begin{center}Statistician's Certification\end{center}}
-\clearpage
-
-\chapter*{\vspace*{-1.0cm}\begin{center}Acknowledgment\end{center}}
-\clearpage
-
+\renewcommand{\contentsname}{TABLE OF CONTENTS}
 \tableofcontents
 \clearpage
 
-\listoffigures
-\clearpage
-
+\addcontentsline{toc}{chapter}{List of Tables}
 \listoftables
 \clearpage
 
-%===============================================
-% ABSTRACT
-%===============================================
-\chapter*{\vspace*{-2.5cm}\begin{center}Abstract\end{center}}
-\addcontentsline{toc}{chapter}{Abstract}
-% TODO: Add abstract here.
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
 \clearpage
 
-%-----------------------------
-% Chapter 1
-%-----------------------------
-\chapter{Introduction} 
-  In the Philippines, these challenges are especially severe. The country's
-geography and urban concentration of medical specialists leave rural
+%===============================================
+% MAIN CONTENT (Arabic page numbering)
+%===============================================
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+%===============================================
+% CHAPTER 1: INTRODUCTION
+%===============================================
+\chapter{Introduction}
+
+In the Philippines, these challenges are especially severe. The
+country's geography and urban concentration of medical specialists leave rural
 populations with limited healthcare options. In response, the Philippine
 government and health institutions have begun embracing telemedicine to broaden
 coverage. The National Telehealth Center has launched SMS and web-based
@@ -173,7 +199,7 @@ platforms connecting rural patients with specialist consultations
 medical records to improve continuity of care across facilities
 \cite{ref36, ref40}.
 
-  Despite these efforts, significant barriers persist. Poor transportation
+Despite these efforts, significant barriers persist. Poor transportation
 infrastructure hinders facility access, particularly during emergencies and
 follow-up care. Unreliable internet connectivity, limited computing resources,
 and low digital literacy among both patients and healthcare workers further
@@ -184,9 +210,9 @@ technological constraints and cultural context of rural Filipino communities
 
 This research seeks to bridge these gaps by developing an integrated
 telemedicine platform specifically designed for the selected rural barangays.
-The platform combines three components --- a comprehensive doctors' database,
-a patient records management system, and an appointment scheduling system ---
-into one user-friendly interface accessible to users with different levels of
+The platform combines three components, a comprehensive doctors' database,
+a patient records management system, and an appointment scheduling system---into
+one user-friendly interface accessible to users with different levels of
 digital literacy.
 
 This initiative aligns with multiple UN Sustainable Development Goals: Good
@@ -197,9 +223,9 @@ and Reduced Inequalities (SDG 10), by examining how digital health solutions
 reduce disparities in healthcare access across different populations and
 socioeconomic groups.
 
-\section*{Review of Related Literature}
+\section{Review of Related Literature}
 
-\subsection*{Telemedicine Adoption and Implementation}
+\subsection{Telemedicine Adoption and Implementation}
 
 Telemedicine, the delivery of healthcare services using information and
 communication technologies, has emerged as a vital solution for healthcare
@@ -208,7 +234,7 @@ healthcare providers to assess, diagnose, and treat patients in remote areas
 by utilizing telecommunications technology to effectively connect medical
 experts with populations that have limited access to healthcare facilities.
 It has shown great promise in overcoming healthcare access issues in rural
-communities around the world.
+communities around the world \cite{ref5, ref34}.
 
 Research shows that telemedicine consultations promote better clinical
 decision-making, reduce unnecessary patient transfers, and increase the chances
@@ -236,16 +262,16 @@ show considerable progress in adoption over time, although significant gaps
 between different types of facilities and locations persist \cite{ref3, ref38}.
 
 Successfully implementing telemedicine requires careful adjustments to local
-circumstances. Detailed analyses reveal Philippines-specific barriers like
-governance issues, unclear licensure requirements, unresolved liability
-problems, and vague reimbursement mechanisms that hinder healthcare provider
-involvement \cite{ref25, ref51}. Healthcare technology must consider local
-cultural practices, language preferences, and health-seeking behaviors to
+circumstances \cite{ref8, ref23}. Detailed analyses reveal Philippines-specific
+barriers like governance issues, unclear licensure requirements, unresolved
+liability problems, and vague reimbursement mechanisms that hinder healthcare
+provider involvement \cite{ref25, ref51}. Healthcare technology must consider
+local cultural practices, language preferences, and health-seeking behaviors to
 ensure meaningful user acceptance in diverse Filipino communities \cite{ref49}.
 Creating user-friendly systems is crucial for sustained adoption rather than
 leaving behind abandoned pilot projects \cite{ref63}.
 
-\subsection*{Patient Information Management System}
+\subsection{Patient Information Management System}
 
 Patient information management involves the organized collection, storage, and
 use of health data to support clinical decision-making and ensure continuity
@@ -257,12 +283,13 @@ care records is limited.
 
 EMR systems significantly improve care coordination, with integrated
 communities achieving better chronic disease outcomes compared to those with
-fragmented records \cite{ref33, ref19}. However, while basic adoption rates
-are high, comprehensive implementation remains lower in rural facilities despite
-recognized benefits \cite{ref12, ref6}. Technical, organizational, and workflow
-barriers continue to hinder smooth information sharing \cite{ref48, ref3,
-ref38}, and digital literacy gaps among older adults and low-income individuals
-require targeted design and training interventions \cite{ref1}.
+fragmented records \cite{ref33, ref19, ref18, ref22}. However, while basic
+adoption rates are high, comprehensive implementation remains lower in rural
+facilities despite recognized benefits \cite{ref12, ref6}. Technical,
+organizational, and workflow barriers continue to hinder smooth information
+sharing \cite{ref48, ref3, ref38}, and digital literacy gaps among older
+adults and low-income individuals require targeted design and training
+interventions \cite{ref1}.
 
 Data security and patient privacy are foundational to EMR trust, requiring
 encryption, access controls, and audit trails \cite{ref41}. Integrated systems
@@ -284,7 +311,7 @@ scheduling details enhance diagnostic workflows \cite{ref53}. Keeping such
 databases accurate remains challenging, necessitating automated verification
 and validation processes \cite{ref35}.
 
-\subsection*{Appointment Scheduling in Healthcare}
+\subsection{Appointment Scheduling in Healthcare}
 
 Appointment scheduling systems are essential to healthcare delivery,
 coordinating patient needs, provider availability, and facility resources.
@@ -295,16 +322,17 @@ distances and transportation barriers, efficient scheduling is especially
 critical for maintaining access and treatment adherence.
 
 Digital scheduling significantly reduces no-show rates compared to offline
-booking, with automated reminders proving particularly effective \cite{ref45}.
-AI-driven tools further improve efficiency by predicting non-attendance and
-optimizing resource allocation \cite{ref56}, while open-access scheduling
-reduces no-shows by offering same-day or next-day appointments \cite{ref26}.
-Predictive models incorporating patient demographics and appointment history
-identify high lead time and prior missed appointments as the strongest
-predictors of non-attendance \cite{ref17, ref13}. Integrated systems also
-improve patient flow and reduce waiting area congestion in underserved
-facilities \cite{ref65}, supporting broader proactive primary care initiatives
-through timely referrals and fewer missed appointments \cite{ref11, ref35}.
+booking, with automated reminders proving particularly effective \cite{ref45,
+ref29, ref57}. AI-driven tools further improve efficiency by predicting
+non-attendance and optimizing resource allocation \cite{ref56}, while
+open-access scheduling reduces no-shows by offering same-day or next-day
+appointments \cite{ref26}. Predictive models incorporating patient demographics
+and appointment history identify high lead time and prior missed appointments
+as the strongest predictors of non-attendance \cite{ref17, ref13}. Integrated
+systems also improve patient flow and reduce waiting area congestion in
+underserved facilities \cite{ref65}, supporting broader proactive primary care
+initiatives through timely referrals and fewer missed appointments
+\cite{ref11, ref35}.
 
 In the Philippines, digital appointment management in rural health centers has
 shortened waiting times and reduced missed appointments through better time
@@ -314,7 +342,7 @@ face unreliable transportation or inflexible work schedules. Systems must
 therefore incorporate easy rescheduling options and reminder methods that
 function without internet access \cite{ref37}.
 
-\section*{Synthesis of the State-of-the-Art}
+\section{Synthesis of the State-of-the-Art}
 
 The detailed collection of works and studies offered valuable insights into the
 topic. These studies backed their claims with relevant data and detailed
@@ -351,26 +379,26 @@ connectivity constraints \cite{ref37}.
 
 Across all three areas, the literature consistently points to the need for an
 integrated, context-sensitive platform that unifies patient records, provider
-information, and appointment scheduling --- precisely the gap this research
+information, and appointment scheduling---precisely the gap this research
 addresses.
 
-\section*{Gap Bridged by the Study}
+\section{Gap Bridged by the Study}
 
 This study addresses important gaps in rural healthcare delivery by creating an
-integrated telemedicine platform specifically for rural barangays in Naga City.
-Existing telemedicine systems often look at patient management and appointment
-scheduling separately. This research offers a more complete solution by
-combining a doctors' database, a patient records management system, and
-appointment scheduling into one platform. It addresses the unreliable internet
-connectivity that is common in rural areas. Healthcare workers can keep entering
-data and accessing patient information even without internet access. Once the
-connection is restored, the system syncs automatically. By bringing these
-features together in one practical system designed for resource-limited
-settings, this research shows how telemedicine solutions can be adapted to meet
-the real technological, infrastructure, and cultural challenges faced in rural
-healthcare.
+integrated telemedicine platform specifically for rural barangays in Naga City
+\cite{ref4}. Existing telemedicine systems often look at patient management
+and appointment scheduling separately. This research offers a more complete
+solution by combining a doctors' database, a patient records management system,
+and appointment scheduling into one platform. It addresses the unreliable
+internet connectivity that is common in rural areas. Healthcare workers can
+keep entering data and accessing patient information even without internet
+access. Once the connection is restored, the system syncs automatically. By
+bringing these features together in one practical system designed for
+resource-limited settings, this research shows how telemedicine solutions can
+be adapted to meet the real technological, infrastructure, and cultural
+challenges faced in rural healthcare.
 
-\section*{Theoretical Framework}
+\section{Theoretical Framework}
 
 This study is grounded in three key theories that collectively support the
 development of the proposed telemedicine system: the Diffusion of Innovations
@@ -382,17 +410,16 @@ and adoption potential within rural healthcare settings.
 According to Goodhue and Thompson (1995), the Task Technology Fit (TTF) Model
 posits that technology will be adopted and effectively utilized when its
 functionalities align with the specific tasks that users are expected to
-perform. The model argues that a strong ``fit'' between task requirements ---
-such as information retrieval, decision-making, communication, and
-documentation --- and the capabilities of the system results in improved
+perform. The model argues that a strong ``fit'' between task requirements---such
+as information retrieval, decision-making, communication, and
+documentation---and the capabilities of the system results in improved
 individual performance and greater likelihood of continued system use. When
 technology supports the user's workflow and reduces the effort required to
 complete essential activities, it becomes more valuable, usable, and integrated
 into daily operations. This model is relevant to the proposed telemedicine
-platform because its success depends on how well its features --- such as
-patient record management, scheduling, and remote consultation support ---
-match the operational needs and constraints of rural healthcare providers
-\cite{ref52}.
+platform because its success depends on how well its features---such as patient
+record management, scheduling, and remote consultation support---match the
+operational needs and constraints of rural healthcare providers \cite{ref52}.
 
 According to Rogers (2020), the Diffusion of Innovations (DOI) Theory explains
 how new ideas, practices, or technologies spread through a population over time.
@@ -414,8 +441,8 @@ Perceived usefulness refers to the extent to which an individual believes that
 a technology enhances task performance and overall productivity, while perceived
 ease of use pertains to the belief that the system can be operated with minimal
 physical and cognitive effort. TAM is highly relevant to the proposed
-telemedicine platform because its adoption depends on users --- especially those
-in rural areas with varying levels of digital literacy --- perceiving the system
+telemedicine platform because its adoption depends on users---especially those
+in rural areas with varying levels of digital literacy---perceiving the system
 as beneficial, simple to navigate, and supportive of their essential healthcare
 tasks.
 
@@ -427,7 +454,7 @@ tasks.
   \label{fig:theoretical}
 \end{figure}
 
-\section*{Conceptual Framework}
+\section{Conceptual Framework}
 
 The enhanced system paradigm is the approach utilized in the conceptualization
 of this study. The input came from various sources to gain a complete
@@ -446,7 +473,7 @@ verification, patient check-up history, and QR code security. The continuous
 feedback mechanism will ensure iterative refinement of the system to remain
 user-friendly, operational, and aligned with rural healthcare needs.
 
-\begin{figure}[!h]
+\begin{figure}[!ht]
   \centering
   \includegraphics[width=0.90\textwidth]{Conceptual Paradigm.jpg}
   \caption{Conceptual Paradigm based on the Input-Process-Output-Outcome (IPOO)
@@ -455,39 +482,39 @@ user-friendly, operational, and aligned with rural healthcare needs.
   \label{fig:conceptual}
 \end{figure}
 
-\section*{Statement of the Problem}
+\section{Statement of the Problem}
 
 This study aims to address the problem in healthcare accessibility of rural
 populations. Specifically, this study seeks to answer the following questions:
 
-\begin{enumerate}[label=\arabic*.]
+\begin{enumerate}[label=\arabic*., leftmargin=0.75in, itemsep=4pt, parsep=0pt]
   \item What are the current practices of rural healthcare providers in rural
         populations with respect to:
-        \begin{enumerate}[label=\alph*)]
+        \begin{enumerate}[label=\alph*), leftmargin=0.5in, itemsep=2pt]
           \item Patient records management
           \item Doctor scheduling
           \item Appointment systems
         \end{enumerate}
   \item What are the challenges encountered in the current system with respect to:
-        \begin{enumerate}[label=\alph*)]
+        \begin{enumerate}[label=\alph*), leftmargin=0.5in, itemsep=2pt]
           \item Patient records management
           \item Doctor scheduling
           \item Appointment systems
         \end{enumerate}
   \item What system can be designed to address the challenges encountered?
   \item What is the level of acceptability of the system in terms of:
-        \begin{enumerate}[label=\alph*)]
+        \begin{enumerate}[label=\alph*), leftmargin=0.5in, itemsep=2pt]
           \item Usability
           \item Reliability
           \item Data security
         \end{enumerate}
 \end{enumerate}
 
-\section*{Assumptions}
+\section{Assumptions}
 
 The research study is anchored on the following key assumptions:
 
-\begin{enumerate}[label=\arabic*.]
+\begin{enumerate}[label=\arabic*., leftmargin=0.75in, itemsep=4pt, parsep=0pt]
   \item Rural healthcare providers in Panicuason, Naga City have specific
         practices for managing patient records, scheduling doctors, and handling
         appointments.
@@ -501,7 +528,7 @@ The research study is anchored on the following key assumptions:
         telemedicine platform and digital records management system.
 \end{enumerate}
 
-\section*{Scope and Delimitation}
+\section{Scope and Delimitation}
 
 This study addresses healthcare accessibility problems in rural populations,
 specifically focusing on rural healthcare providers and their patients. The
@@ -529,53 +556,53 @@ or iOS compatibility. Factors such as internet instability, power outages,
 varying digital literacy levels, and changes in healthcare policies are also
 beyond the study's scope.
 
-\section*{Significance of the Study}
+\section{Significance of the Study}
 
 This research is important for various stakeholders and contributes to improving
 healthcare equity and digital health innovation. The following are the key
 beneficiaries:
 
-\textbf{Patients in Rural Communities.} Rural residents will see the most direct
+\indent\textbf{Patients in Rural Communities.} Rural residents will see the most direct
 benefits by avoiding expensive trips to urban medical facilities for routine
 check-ups. Patients save money on transportation and time spent traveling,
 allowing them to access healthcare without disrupting work or family
 responsibilities. Digital medical records give patients more health information,
 while the appointment system cuts down on waiting times.
 
-\textbf{Rural Healthcare Providers.} Healthcare providers in rural health units
+\indent\textbf{Rural Healthcare Providers.} Healthcare providers in rural health units
 will benefit from automated patient record management and better appointment
 scheduling. Digital patient records allow for quicker clinical decisions,
 especially during emergencies. The integrated doctors' database makes it easier
 to refer patients to specialists and coordinate care.
 
-\textbf{Community Health Workers.} Frontline workers gain better capabilities
+\indent\textbf{Community Health Workers.} Frontline workers gain better capabilities
 through quick access to patient information for consultations and emergencies.
 The system reduces paperwork, allowing them to focus on direct patient
 interaction and health education. Workers can help facilitate remote
 consultations for patients uncomfortable with technology and track health trends
 to spot emerging issues early.
 
-\textbf{Health Administrators and Local Government Officials.} Administrators
+\indent\textbf{Health Administrators and Local Government Officials.} Administrators
 get valuable data on how telemedicine helps fill gaps in rural healthcare,
 supporting better resource allocation decisions. The platform's reporting
 features allow tracking of disease prevalence, service use, and community
 healthcare needs.
 
-\textbf{Technology Developers.} Technology developers get practical insights
+\indent\textbf{Technology Developers.} Technology developers get practical insights
 into the technical needs and key features that are most important to rural
 healthcare stakeholders. The research outlines detailed requirements for
 building systems that can work offline and function well even with unreliable
 internet access.
 
-\textbf{Academic Researchers.} The research community benefits from clear
+\indent\textbf{Academic Researchers.} The research community benefits from clear
 frameworks for creating easy-to-use digital health solutions for rural areas
 with limited resources. This study offers evidence on effective design methods
 and implementation techniques specifically made for resource-limited settings,
 including validated tools for measuring how acceptable telemedicine is.
 
-\section*{Definition of Terms}
+\section{Definition of Terms}
 
-\textbf{E-health.} E-health, also called electronic health or digital health,
+\indent\textbf{E-health.} E-health, also called electronic health or digital health,
 refers to using information and communication technologies in healthcare
 delivery \cite{ref66}. This includes telemedicine, electronic medical records,
 and digital health platforms. It covers any health-related service or
@@ -583,45 +610,45 @@ information provided electronically through the internet, mobile devices, and
 telecommunications systems to improve healthcare access, quality, and
 efficiency.
 
-\textbf{E-health for All.} The main principle and title of this research. It
+\indent\textbf{E-health for All.} The main principle and title of this research. It
 highlights the need for equal access to digital health technologies for
 everyone, regardless of where they live, their income, or their technology
 skills \cite{ref20}. In this study, it means committing to creating inclusive,
 user-friendly telemedicine solutions aimed specifically at rural communities in
 Naga City.
 
-\textbf{Telemedicine.} The delivery of healthcare services and clinical
+\indent\textbf{Telemedicine.} The delivery of healthcare services and clinical
 information through communication technologies \cite{ref24}. This approach
 helps overcome geographical barriers and improves access to medical services
 for patients in remote areas.
 
-\textbf{User-centered design.} A development methodology that focuses on the
+\indent\textbf{User-centered design.} A development methodology that focuses on the
 needs, preferences, and limitations of end-users during the design process
 \cite{ref55}. It involves actively engaging users in defining requirements,
 evaluating prototypes, and refining systems.
 
-\textbf{Rural healthcare.} Providing medical services in isolated or underserved
+\indent\textbf{Rural healthcare.} Providing medical services in isolated or underserved
 areas \cite{ref47}. These locations often lack adequate healthcare
 infrastructure, have few medical specialists, and face significant barriers to
 quality health services.
 
-\textbf{Telehealth platform.} A digital health ecosystem that combines various
+\indent\textbf{Telehealth platform.} A digital health ecosystem that combines various
 functions \cite{ref61}, including provider directories, patient information
 systems, and scheduling tools to facilitate remote healthcare delivery and
 improve care coordination.
 
-\textbf{Healthcare accessibility.} How easily individuals can obtain necessary
+\indent\textbf{Healthcare accessibility.} How easily individuals can obtain necessary
 health services on time. It considers factors like physical availability,
 geographical proximity, economic affordability, and organizational fit.
 
 \clearpage
 
-%-----------------------------
-% Chapter 2
-%-----------------------------
+%===============================================
+% CHAPTER 2: METHODS
+%===============================================
 \chapter{Methods}
 
-\section*{Research Design}
+\section{Research Design}
 
 This study will adopt a developmental-descriptive qualitative research design.
 This approach was chosen to describe and understand the current healthcare
@@ -644,7 +671,7 @@ collection phase}, where the researchers conduct interviews and gather feedback.
 Phase 4 is the \textit{analysis phase}, where all information is organized to
 make recommendations.
 
-\subsection*{Software Methodology}
+\subsection{Software Methodology}
 
 The software development methodology for the E-Health for All application will
 follow an iterative and incremental approach, combining elements of the Agile
@@ -655,7 +682,8 @@ present them to users, gather feedback, and make improvements before proceeding.
 necessary features based on research. Developers will create simple mockups and
 share them with healthcare providers and rural residents. Programming will then
 begin in phases:
-\begin{enumerate}[label=\arabic*.]
+
+\begin{enumerate}[label=\arabic*., leftmargin=0.75in, itemsep=2pt, parsep=0pt]
   \item User registration and doctor database
   \item Appointment scheduling
   \item Video consultations and patient records
@@ -671,14 +699,14 @@ Security testing will ensure that patient data is protected.
 identify issues before the full rollout. Training will be provided to healthcare
 providers, community health workers, and rural residents.
 
-\section*{System Design}
+\section{System Design}
 
 The system design process employed several modeling techniques such as use case
 and system workflows to map user interactions and operational processes. These
 techniques directly captured the functional requirements, user actions, and
 step-by-step procedures within the system.
 
-\subsection*{Use Case}
+\subsection{Use Case}
 
 The use case diagram shows the specific interactions between patients, healthcare
 providers, and system administrators with the system. In the use case diagram,
@@ -690,11 +718,11 @@ application.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.90\textwidth]{Use Case Diagram.jpg}
-  \caption{Use Case Diagram...}
+  \caption{Use Case Diagram of the E-Health for All Telemedicine System.}
   \label{fig:usecase}
 \end{figure}
 
-\subsection*{System Workflows}
+\subsection{System Workflows}
 
 The system workflows illustrate the sequential processes and decision points
 for key operations within the E-Health for All Telemedicine System. These
@@ -704,26 +732,26 @@ functionalities.
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.90\textwidth]{System Workflows.jpg}
-  \caption{Use Case Diagram...}
-  \label{fig:usecase}
+  \caption{System Workflows of the E-Health for All Telemedicine System.}
+  \label{fig:workflows}
 \end{figure}
 
-\subsection*{Systems Architecture}
+\subsection{Systems Architecture}
 
 The system architecture for the E-Health for All Telemedicine System integrates
 three key stakeholders: Healthcare Providers (Doctors), Rural residents, and
 System Administrators. The proposed system comprises three main components
 reflected in the Application Layer of the architecture:
 
-\begin{enumerate}[label=\arabic*.]
-  \item \textbf{Web-based platform for healthcare providers} --- includes
+\begin{enumerate}[label=\arabic*., leftmargin=0.75in, itemsep=4pt, parsep=0pt]
+  \item \textbf{Web-based platform for healthcare providers}---includes
         secure login, patient record management, video consultation features,
         and the ability to document symptoms, diagnoses, and prescriptions.
-  \item \textbf{Mobile application for rural residents} --- allows users to
+  \item \textbf{Mobile application for rural residents}---allows users to
         schedule appointments, access medical records, conduct video
         consultations, receive appointment reminders via SMS, and access health
         education information.
-  \item \textbf{Doctor database and scheduling system} --- maintains provider
+  \item \textbf{Doctor database and scheduling system}---maintains provider
         profiles including specializations, qualifications, availability, and
         consultation fees.
 \end{enumerate}
@@ -731,11 +759,11 @@ reflected in the Application Layer of the architecture:
 \begin{figure}[H]
   \centering
   \includegraphics[width=0.90\textwidth]{E-Health for All System design Architecture.jpg}
-  \caption{Use Case Diagram...}
-  \label{fig:usecase}
+  \caption{System Architecture of the E-Health for All Telemedicine System.}
+  \label{fig:architecture}
 \end{figure}
 
-\section*{Population and Sample}
+\section{Population and Sample}
 
 The researcher determined the respondents through a systematic selection process
 based on their direct involvement with rural healthcare delivery at Panicuason
@@ -756,17 +784,17 @@ The sample size for rural residents is determined using Slovin's formula:
   \label{eq:slovin}
 \end{equation}
 
-\noindent where:
-\begin{itemize}[noitemsep]
+ where:
+\begin{itemize}[leftmargin=1in, itemsep=2pt, parsep=0pt]
   \item $n$ = required sample size
   \item $N$ = total population of Barangay Panicuason
   \item $e$ = margin of error (set at $0.05$ or $5\%$)
 \end{itemize}
 
-This formula helps ensure our sample size is adequate to represent the barangay
+ This formula helps ensure our sample size is adequate to represent the barangay
 population while maintaining statistical reliability.
 
-\section*{Research Locale}
+\section{Research Locale}
 
 The study will be conducted at Barangay Panicuason Rural Health Unit in Naga
 City, Camarines Sur. Barangay Panicuason is located outside the urban center
@@ -780,9 +808,9 @@ services including primary care consultations, maternal and child health
 programs, immunization services, disease prevention activities, and health
 education.
 
-\section*{Data Gathering Procedure}
+\section{Data Gathering Procedure}
 
-\textbf{Preparation Phase.} This is the first step in establishing formal
+\indent\textbf{Preparation Phase.} This is the first step in establishing formal
 agreements and obtaining necessary approvals before starting the research. It
 involves getting approval and preparing formal letters to request permission
 from barangay officials and local health officers, and creating consent forms
@@ -812,7 +840,7 @@ conversations with stakeholders, allowing for deeper exploration of issues and
 concerns. The researchers will conduct individual interviews lasting 30 to 45
 minutes with rural residents, healthcare providers, and IT personnel.
 
-\section*{Validation and Testing Methods}
+\section{Validation and Testing Methods}
 
 \textbf{Functionality Testing.} Unit testing verified individual components,
 with each function tested independently to ensure correct performance. Test
@@ -839,7 +867,7 @@ representative users. Task completion rates measured how many users successfully
 completed tasks. Time-on-task measured efficiency. Error rates counted mistakes
 made during tasks.
 
-\section*{Research Instrument}
+\section{Research Instrument}
 
 \textbf{Interview Guides.} Researchers will prepare interview guides for rural
 residents of Barangay Panicuason covering: experiences with healthcare services
@@ -855,7 +883,7 @@ distance traveled to see a doctor, healthcare spending, frequency of delaying
 medical care, mobile phone and internet access, and preferred telemedicine
 features.
 
-\section*{Ethical Considerations}
+\section{Ethical Considerations}
 
 \textbf{Voluntary Participation.} Participation in this study is completely
 voluntary. No one will be pressured or given incentives that could unduly
@@ -882,9 +910,9 @@ to the research team.
 Data Privacy Act of 2012 (Republic Act No. 10173). Personal identifiers will
 be removed from datasets, and survey responses will remain anonymous.
 
-\section*{Statistical Tools}
+\section{Statistical Tools}
 
-\subsection*{Descriptive Statistics}
+\subsection{Descriptive Statistics}
 
 The study employed descriptive statistical methods to summarize and describe
 the characteristics of the sample and their responses.
@@ -897,7 +925,7 @@ answer option, percentages are calculated using the formula:
   \label{eq:percentage}
 \end{equation}
 
-\noindent where $f$ is the frequency or number of responses for a specific
+ where $f$ is the frequency or number of responses for a specific
 option and $N$ is the total number of respondents.
 
 \textbf{Weighted Mean.} For Likert-scale items, the weighted mean is calculated
@@ -908,17 +936,17 @@ using the formula:
   \label{eq:weightedmean}
 \end{equation}
 
-\noindent where $W$ is the weight or scale value (1--5 for a 5-point Likert
+ where $W$ is the weight or scale value (1--5 for a 5-point Likert
 scale), $f$ is the frequency of respondents who chose that value, and $N$ is
 the total number of respondents.
 
-\subsection*{Frequency Distribution}
+\subsection{Frequency Distribution}
 
 Frequency tables display how many respondents selected each response option.
 Table~\ref{tab:frequency} shows a sample frequency distribution for a
 5-point satisfaction scale.
 
-\begin{table}[h]
+\begin{table}[!ht]
   \centering
   \caption{Sample Frequency Distribution of Respondent Satisfaction}
   \label{tab:frequency}
@@ -938,14 +966,14 @@ Table~\ref{tab:frequency} shows a sample frequency distribution for a
   \end{tabular}
 \end{table}
 
-\subsection*{Statistical Treatment of Data}
+\subsection{Statistical Treatment of Data}
 
 The data gathered will be interpreted using a five-point Likert scale to measure
 the respondents' attitudes, opinions, perceptions, and preferences regarding the
 user-centered telemedicine system. Table~\ref{tab:likert} shows the
 interpretation scale used for weighted mean values.
 
-\begin{table}[h]
+\begin{table}[!ht]
   \centering
   \caption{Likert Scale for Agreement on Telemedicine System Acceptability}
   \label{tab:likert}
@@ -962,12 +990,12 @@ interpretation scale used for weighted mean values.
   \end{tabular}
 \end{table}
 
-\section*{Project Timeline}
+\section{Project Timeline}
 
 Table~\ref{tab:timeline} outlines the systematic schedule of activities for
 conducting the research study on the user-centered telemedicine system.
 
-\begin{table}[h]
+\begin{table}[!ht]
   \centering
   \caption{Project Timeline from Preparation Phase to Prototype Implementation}
   \label{tab:timeline}
@@ -975,7 +1003,7 @@ conducting the research study on the user-centered telemedicine system.
   \begin{tabular}{lcccccccc}
     \toprule
     \textbf{Activity} & \textbf{M1} & \textbf{M2} & \textbf{M3} &
-    \textbf{M4} & \textbf{M5} & \textbf{M6} & \textbf{M7} & \textbf{W8} \\
+    \textbf{M4} & \textbf{M5} & \textbf{M6} & \textbf{M7} & \textbf{M8} \\
     \midrule
     \multicolumn{9}{l}{\textit{Preparation Phase}} \\
     Finalize proposal and instruments
@@ -1019,43 +1047,377 @@ conducting the research study on the user-centered telemedicine system.
 \clearpage
 
 %===============================================
-% CHAPTER 3 (Placeholder)
+% CHAPTER 3: RESULTS AND DISCUSSIONS
 %===============================================
 \chapter{Results and Discussions}
 
-\section*{Results}
+This chapter presents the findings gathered from the survey administered
+to the health facility personnel of Barangay Panicuason Rural Health
+Unit in Naga City. Results are organized according to the specific
+research objectives: (1) current healthcare practices, (2) challenges
+encountered in the current system, (3) system design plans as the
+prototype response to identified challenges, and (4) the level of
+acceptability of the initial prototype in terms of usability,
+reliability, and data security. Data are presented using weighted mean
+scores and frequency distributions, discussed in relation to the
+reviewed literature, and linked to the theoretical frameworks guiding
+the study.
 
-\subsection*{Problem 1: Current Practices of Rural Healthcare Providers}
-% TODO: Add findings here
+\section{Profile of Respondents}
 
-\subsection*{Problem 2: Challenges in the Current System}
-% TODO: Add findings here
+A total of 13 health facility personnel completed the survey
+questionnaire during the data-gathering phase. Table~\ref{tab:demographics}
+presents the demographic profile of the respondents.
 
-\subsection*{Problem 3: System Design to Address Challenges}
-% TODO: Add findings here
+\begin{table}[!ht]
+  \centering
+  \caption{Demographic Profile of Survey Respondents (n = 13)}
+  \label{tab:demographics}
+  \small
+  \begin{tabular}{lcc}
+    \toprule
+    \textbf{Category} & \textbf{Frequency (f)} & \textbf{Percentage (\%)} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{A. Sex}} \\
+    Female & 12 & 92.3\% \\
+    Male   & 1  & 7.7\% \\
+    Total  & 13 & 100\% \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{B. Position / Designation}} \\
+    Dental Health Worker (DHW) & 7 & 53.8\% \\
+    Midwife & 1 & 7.7\% \\
+    Encoder & 1 & 7.7\% \\
+    Barangay Nutrition Scholar (BNS) & 1 & 7.7\% \\
+    Community Based Rehabilitation Specialist (CBRS) & 1 & 7.7\% \\
+    Barangay Social Welfare Aide (BSWA) & 1 & 7.7\% \\
+    Total & 13 & 100\% \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{C. Age Bracket}} \\
+    Below 25 years old & 1 & 7.7\% \\
+    25--34 years old & 6 & 46.2\% \\
+    35--44 years old & 4 & 30.8\% \\
+    45 years old and above & 2 & 15.4\% \\
+    Total & 13 & 100\% \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{D. Years of Experience}} \\
+    Less than 1 year & 0 & 0\% \\
+    1--3 years & 1 & 7.7\% \\
+    4--6 years & 3 & 30.77\% \\
+    7--9 years & 0 & 0\% \\
+    10 years and above & 8 & 61.54\% \\
+    Total & 13 & 100\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
-\section*{Design and System Plans}
-% TODO
+The respondents were predominantly female (92.3\%), consistent with the
+largely female composition of community health workforces in
+Panicuason. The majority were aged 25--34 (46.2\%), indicating a
+relatively young and potentially technology-receptive group. In terms
+of work experience, most respondents had 10 years or more of service
+(61.54\%), followed by those with 4--6 years (30.77\%), while only a
+small proportion had 1--3 years (7.69\%) and none fell within the 7--9
+year range. This suggests that the respondents generally possess
+substantial professional experience, enabling them to provide informed
+and reliable assessments of current operational practices. These
+demographics align with the Task--Technology Fit (TTF) theory's premise
+that technology adoption is influenced by users' experiential
+familiarity with their work tasks \cite{ref52}.
 
-\section*{Summary of Findings}
-% TODO
+\section{Current Practices of Rural Healthcare Providers}
 
-\section*{Conclusions}
-% TODO
+Research Question 1 asked: ``What are the current practices of rural
+healthcare providers with respect to patient records management, doctor
+and health worker scheduling, and appointment systems?''
+Table~\ref{tab:practices} presents the weighted mean scores for each
+indicator.
 
-\section*{Recommendations}
-% TODO
+\noindent\textit{Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20),
+3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Current Healthcare Practices --- Weighted Mean Scores (n = 13)}
+  \label{tab:practices}
+  \small
+  \begin{tabular}{p{9cm}cc}
+    \toprule
+    \textbf{Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{A. Patient Records Management}} \\
+    2.1 Records documented immediately after each consultation & 4.70 & Always \\
+    2.2 Records stored in an organized and accessible manner & 4.60 & Always \\
+    2.3 Records updated regularly to reflect current health status & 4.50 & Always \\
+    2.4 Records retrieved quickly and accurately when needed & 4.60 & Always \\
+    \textbf{Overall Weighted Mean --- Patient Records Management} & \textbf{4.60} & \textbf{Always} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{B. Doctor and Health Worker Scheduling}} \\
+    2.5 Schedules planned and communicated in advance & 4.20 & Often \\
+    2.6 Availability clearly recorded and accessible to staff & 4.20 & Often \\
+    2.7 Schedule changes updated and communicated promptly & 4.20 & Often \\
+    2.8 Backup/replacement arranged when scheduled worker is unavailable & 4.50 & Always \\
+    \textbf{Overall Weighted Mean --- Doctor Scheduling} & \textbf{4.28} & \textbf{Often} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{C. Appointment Systems}} \\
+    2.9 Appointments arranged in an orderly and systematic manner & 4.50 & Always \\
+    2.10 Patients informed of appointment schedules in advance & 4.50 & Always \\
+    2.11 Appointment records maintained accurately to avoid double-booking & 4.30 & Often \\
+    2.12 Patients attended within a reasonable waiting time & 4.20 & Often \\
+    \textbf{Overall Weighted Mean --- Appointment Systems} & \textbf{4.38} & \textbf{Often} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The results revealed consistently high practice scores across all three
+domains. Patient records management registered the highest overall
+weighted mean of 4.60 (Always), indicating that health facility
+personnel demonstrate strong commitment to documenting, organizing, and
+retrieving patient records. Notably, records are documented immediately
+after consultations (WM = 4.70), reflecting adherence to standard
+clinical documentation protocols.
+
+Doctor and health worker scheduling obtained an overall WM of 4.28
+(Often), with backup arrangement scoring highest at 4.50 (Always),
+suggesting that contingency planning is well-established at the
+facility. Appointment systems averaged 4.38 (Often), with systematic
+arrangement and advance patient notification both scoring 4.50
+(Always). These high practice scores align with findings by Santos,
+Mendoza, and Cruz \cite{ref40}, who noted that Philippine rural health
+units have established basic operational protocols, though
+implementation quality varies significantly between facilities.
+
+These findings support the Task--Technology Fit theory \cite{ref52} in
+that the existing manual practices are well-established and purposive.
+A digital system that replicates and enhances these existing workflows
+rather than replacing them is more likely to achieve strong adoption
+among health workers who are already familiar with structured
+documentation and scheduling routines \cite{ref67}.
+
+\section{Challenges Encountered in the Current System}
+
+Research Question 2 asked: ``What are the challenges encountered in the
+current system?'' Table~\ref{tab:challenges} presents the weighted mean
+scores for each challenge indicator.
+
+\noindent\textit{Scale: 5 = Always (4.21--5.00), 4 = Often (3.41--4.20),
+3 = Sometimes (2.61--3.40), 2 = Rarely (1.81--2.60), 1 = Never (1.00--1.80)}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Challenges in Current Healthcare Practices --- Weighted Mean Scores (n = 13)}
+  \label{tab:challenges}
+  \small
+  \begin{tabular}{p{9cm}cc}
+    \toprule
+    \textbf{Challenge Indicator} & \textbf{WM} & \textbf{Interpretation} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{A. Patient Records Management}} \\
+    3.1 Patient records are difficult to organize and manage & 3.20 & Sometimes \\
+    3.2 Patient records are missing or incomplete & 2.80 & Sometimes \\
+    3.3 Retrieving a patient's record takes too much time & 3.00 & Sometimes \\
+    3.4 Records are lost or damaged due to current storage method & 2.80 & Sometimes \\
+    \textbf{Overall Weighted Mean --- Patient Records Challenges} & \textbf{2.95} & \textbf{Sometimes} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{B. Doctor and Health Worker Scheduling}} \\
+    3.5 Scheduling conflicts among doctors/health workers occur & 3.00 & Sometimes \\
+    3.6 No clear or updated record of availability & 2.90 & Sometimes \\
+    3.7 Health workers assigned to multiple duties simultaneously & 2.70 & Sometimes \\
+    3.8 Schedule changes not communicated to concerned staff & 2.70 & Sometimes \\
+    \textbf{Overall Weighted Mean --- Scheduling Challenges} & \textbf{2.83} & \textbf{Sometimes} \\
+    \midrule
+    \multicolumn{3}{l}{\textbf{C. Appointment Systems}} \\
+    3.9 Patients experience long waiting times before being attended to & 3.00 & Sometimes \\
+    3.10 Delays in processing patient appointments & 2.90 & Sometimes \\
+    3.11 Double-bookings or missed appointments occur & 2.70 & Sometimes \\
+    3.12 No organized system for tracking or confirming appointments & 3.00 & Sometimes \\
+    \textbf{Overall Weighted Mean --- Appointment Challenges} & \textbf{2.90} & \textbf{Sometimes} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+All challenge indicators were rated in the ``Sometimes'' range
+(WM = 2.61--3.40), confirming that while problems were not constant,
+they occurred with enough regularity to warrant systematic intervention.
+The most frequently cited challenge across domains was the difficulty
+in organizing and managing patient records (WM = 3.20), consistent with
+findings by D'Amore et al. \cite{ref12} that paper-based record systems
+in rural health facilities are particularly susceptible to
+organizational lapses due to high patient volumes and limited
+administrative staffing.
+
+Scheduling challenges averaged 2.83, with scheduling conflicts
+(WM = 3.00) and unclear availability records (WM = 2.90) as primary
+concerns. This aligns with Mendoza, Cruz, and Santos \cite{ref28}, who
+found that the absence of a centralized scheduling system in Philippine
+rural health units contributes to coordination failures, particularly
+during peak consultation periods. Appointment system challenges
+averaged 2.90, with the absence of a tracking system (WM = 3.00) and
+long patient waiting times (WM = 3.00) as the most persistent issues.
+Del Rosario \cite{ref50} similarly found that the lack of digital
+appointment management in Philippine rural health centers contributes
+significantly to extended waiting times and patient dissatisfaction.
+
+These ``Sometimes'' ratings, while not alarming individually,
+collectively defined a pattern of recurring inefficiency that compounds
+over time. They validated the need for a digital solution that
+addresses record organization, scheduling conflict detection,
+appointment tracking, and automated reminders---all of which are core
+features of the proposed E-Health for All system \cite{ref69}.
+
+\section{System Design and Plans for the Prototype}
+
+Research Question 3 asked: ``What system can be designed to address the
+identified challenges?'' This section presents the importance ratings
+for proposed system features. Table~\ref{tab:features} describes the
+design plans for the prototype, including the use case, workflow, and
+database schema.
+
+\noindent\textit{Scale: 5 = Very Important (4.21--5.00), 4 = Important
+(3.41--4.20), 3 = Moderately Important (2.61--3.40), 2 = Slightly
+Important (1.81--2.60), 1 = Not Important (1.00--1.80)}
+
+\begin{table}[!ht]
+  \centering
+  \caption{Importance of Proposed Features --- Weighted Mean Scores (n = 13)}
+  \label{tab:features}
+  \small
+  \begin{tabular}{p{9cm}cc}
+    \toprule
+    \textbf{Proposed System Feature} & \textbf{WM} & \textbf{Interpretation} \\
+    \midrule
+    4.1 Digital storage and easy retrieval of patient records & 4.50 & Very Important \\
+    4.2 Automated doctor/worker scheduling with conflict detection & 4.50 & Very Important \\
+    4.3 Online patient appointment booking & 4.60 & Very Important \\
+    4.4 Automated appointment reminders and notifications & 4.80 & Very Important \\
+    4.5 Secure login and role-based access control & 4.90 & Very Important \\
+    \textbf{Overall Weighted Mean} & \textbf{4.66} & \textbf{Very Important} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+All five proposed features received ``Very Important'' ratings, with an
+overall weighted mean of 4.66. Secure login and role-based access
+control (WM = 4.90) ranked highest, reflecting a strong awareness among
+health workers of data privacy obligations under the Data Privacy Act
+of 2012. Automated reminders (WM = 4.80) ranked second, directly
+addressing the challenge of missed appointments (Item 3.11, WM = 2.70)
+and long waiting times (Item 3.9, WM = 3.00). Online appointment
+booking (WM = 4.60) and digital storage (WM = 4.50) also scored highly,
+validating the core functional design of the proposed system. These
+ratings are consistent with the TAM framework \cite{ref58}, where
+perceived usefulness---as evidenced by the high importance ratings---is
+a primary determinant of technology adoption intention.
+
+\section{Summary of Findings}
+
+This section provides a concise synthesis of the study's key findings
+and reflects on their broader significance in advancing rural
+healthcare delivery through digital innovation.
+
+This study aimed to design and develop E-Health for All, a user-centered
+telemedicine platform for Barangay Panicuason Rural Health Unit in Naga
+City, addressing inefficiencies in patient records management, health
+worker scheduling, and appointment systems. Using a
+developmental-descriptive research design, data were gathered from 13
+health facility personnel to document current practices, identify
+challenges, evaluate proposed system features, and assess prototype
+acceptability.
+
+The findings reveal that health facility personnel had already
+established strong baseline practices across all three operational
+domains, indicating a structured and disciplined workforce. This is
+significant because it confirms that the E-Health for All system enters
+a context where existing workflows are well-established, making
+adoption more likely when the platform is designed to enhance rather
+than replace familiar routines---consistent with the Task--Technology
+Fit (TTF) theory.
+
+Despite these strong practices, recurring challenges were confirmed
+across all domains. Difficulties in organizing physical records, the
+absence of a systematic appointment tracking mechanism, and scheduling
+conflicts among health workers were the most consistently reported
+concerns. These findings collectively validate the study's core
+rationale---that an integrated telemedicine platform is both necessary
+and timely for a facility of this scale and context.
+
+All proposed system features were rated very important, with data
+security, automated reminders, and online booking receiving the highest
+endorsements---directly corresponding to the identified challenges.
+This alignment confirms that the system is grounded in users' actual
+needs, consistent with the Technology Acceptance Model (TAM). The
+respondent profile, predominantly female, relatively young, and
+experienced, further supports readiness for a managed digital
+transition as affirmed by the Diffusion of Innovations (DOI) theory
+\cite{ref68}.
+
+\section{Conclusions}
+
+Overall, this study demonstrates that E-Health for All is both
+technically feasible and operationally justified for Barangay
+Panicuason RHU. Beyond its immediate application, it offers a
+replicable framework for designing context-sensitive telemedicine
+solutions in similarly resource-limited settings.
+
+\section{Recommendations}
+
+Based on the conclusions of this study, the following recommendations
+are directed to the key stakeholders involved in the deployment,
+improvement, and continued research of the E-Health for All
+telemedicine system.
+
+\indent\textbf{For the Barangay Panicuason Health Unit and the Local
+Government Unit.} The local government unit should pursue the formal
+adoption and full deployment of the E-Health for All system by
+allocating a dedicated budget for device procurement, internet
+connectivity, and system maintenance. A structured onboarding program
+should be conducted prior to deployment to ensure a smooth transition
+from paper-based to digital operations.
+
+
+\indent\textbf{For System Developers and Future Development Teams.}
+Developers should expand the system in future iterations to include
+laboratory result integration, pharmacy management, a patient-facing
+portal, and iOS compatibility. Offline functionality should be
+strengthened to maintain data access during internet outages, and all
+development must strictly uphold the Data Privacy Act of 2012 through
+encryption, role-based access controls, and regular security auditing.
+
+\indent\textbf{For Health Facility Personnel.} Health workers should
+actively engage during the pilot phase by documenting usability issues
+and communicating improvement suggestions through formal feedback
+channels. Their sustained adoption and cooperation will be essential to
+the system's continuous refinement and long-term success.
+
+\indent\textbf{For Academic Researchers and Future Studies.} Future
+researchers should extend this study by including community residents
+as secondary respondents and conducting longitudinal evaluations to
+assess long-term system impact. Comparative studies across multiple
+rural health units are recommended, and future instruments should
+incorporate the System Usability Scale (SUS) and Cronbach's Alpha to
+strengthen methodological rigor.
+
+\indent\textbf{For Policymakers and the Department of Health.} The
+Department of Health should consider the E-Health for All model as a
+pilot reference for rural health unit digitalization nationwide.
+Policymakers should provide technical and financial support to local
+government units pursuing similar initiatives and establish
+interoperability standards to connect locally developed platforms with
+national health systems such as iHOMIS and the National Health Data
+Repository.
 
 %===============================================
 % REFERENCES
 %===============================================
 \clearpage
-\printbibliography
+{\sloppy
+\printbibliography[heading=bibintoc, title={References}]}
 
 \clearpage
 \chapter*{Curriculum Vitae}
+\addcontentsline{toc}{chapter}{Curriculum Vitae}
 
 \clearpage
 \chapter*{Appendices}
+\addcontentsline{toc}{chapter}{Appendices}
 
 \end{document}
